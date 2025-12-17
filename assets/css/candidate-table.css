@@ -1,0 +1,253 @@
+/* table */
+.main-content-table-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: 0 24px 16px 24px;
+}
+
+/* Avatar styles */
+.candidate-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  flex-shrink: 0;
+  text-transform: uppercase;
+}
+
+.candidate-name-wrapper {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.candidate-name-wrapper span {
+  text-overflow: ellipsis;
+}
+
+/* Star Rating */
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.star-rating i {
+  font-size: 14px;
+}
+
+.star-filled {
+  color: #fbbf24;
+}
+
+.star-empty {
+  color: #d1d5db;
+}
+
+/* Fit Profile Badge */
+.fit-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.fit-badge:hover {
+  opacity: 0.85;
+}
+
+.fit-badge-dot {
+  font-size: 10px;
+  line-height: 1;
+}
+
+.fit-badge-text {
+  font-weight: 600;
+}
+
+.fit-badge-arrow {
+  font-size: 10px;
+  margin-left: 2px;
+}
+
+/* Badge màu đỏ */
+.fit-badge-low {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.fit-badge-low .fit-badge-dot {
+  color: #dc2626;
+}
+
+.fit-badge-low .fit-badge-arrow {
+  color: #dc2626;
+}
+
+/* Badge màu vàng */
+.fit-badge-medium {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+.fit-badge-medium .fit-badge-dot {
+  color: #d97706;
+}
+
+.fit-badge-medium .fit-badge-arrow {
+  color: #d97706;
+}
+
+/* Badge màu xanh lá */
+.fit-badge-high {
+  background-color: #d1fae5;
+  color: #059669;
+}
+
+.fit-badge-high .fit-badge-dot {
+  color: #059669;
+}
+
+.fit-badge-high .fit-badge-arrow {
+  color: #059669;
+}
+
+/* Header */
+.table-header-wrapper {
+  flex-shrink: 0;
+  position: relative;
+  border-bottom: 1px solid #e0e6ec;
+  border-top: 1px solid #e0e6ec;
+  background-color: #f9fafb !important;
+  z-index: 10;
+}
+
+.table-header-wrapper .table-header-cell {
+  color: black;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px 12px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  border-right: 1px solid #f1f2f6;
+  background: #f9fafb;
+}
+
+/* Vùng cuộn ngang cho các cột */
+.table-header-scroll-area {
+  overflow-x: hidden;
+  overflow-y: hidden;
+  white-space: nowrap;
+  padding-right: 0;
+}
+
+/* Table Body */
+.table-body-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  background-color: white;
+  position: relative;
+}
+
+.table-body-scroll-area {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.candidate-data-rows {
+  display: flex;
+  flex-direction: column;
+  min-width: max-content;
+}
+
+.table-row {
+  border-bottom: 1px solid #dddddd;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  height: 48px;
+}
+
+.table-row:hover {
+  background-color: #e1eeff;
+  cursor: pointer;
+}
+
+.table-cell {
+  padding: 10px 12px;
+  font-weight: 400;
+  font-size: 14px;
+  color: #333;
+  flex-shrink: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+}
+
+.row-duplicate {
+  background-color: #ffece6;
+}
+
+/* Table Footer (Phân trang) */
+.table-footer {
+  flex-shrink: 0;
+  padding: 8px 16px;
+  background-color: #f5f5f5;
+  border-top: none;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.select-page-size {
+  margin-left: 8px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.pagination-controls .control-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background-color: inherit;
+  border-radius: 4px;
+  cursor: pointer;
+  color: black;
+}
+
+/* style thanh scroll */
+.table-header-scroll-area::-webkit-scrollbar,
+.table-body-scroll-area::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+.table-header-scroll-area::-webkit-scrollbar-thumb,
+.table-body-scroll-area::-webkit-scrollbar-thumb {
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.12);
+}

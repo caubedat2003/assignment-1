@@ -1,0 +1,142 @@
+/* header */
+.header .header-left {
+  max-width: 650px;
+  width: auto;
+  padding-left: 16px;
+  overflow: hidden;
+  z-index: 10;
+  height: 100%;
+}
+
+.header-left .header-event-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.header-left .header-event-container .event-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: auto 100%;
+}
+
+.event-bg--red {
+  background-image: url("../images/navbar-bg-noel.ff04816e6511986f.svg");
+  background-size: 100% 100%;
+  background-position: left top;
+  z-index: 1;
+}
+
+.event-bg--decor {
+  background-image: url("../images/event-header.8a0adb3bd0c107ff.svg");
+  background-position: 40px bottom;
+  background-size: auto 100%;
+  z-index: 6;
+}
+
+.header-left .header-content {
+  position: relative;
+  z-index: 5;
+  height: 100%;
+}
+
+.header-left .header-title {
+  font-size: 18px;
+  font-weight: 700;
+  font-style: normal;
+  color: #1f1f1f;
+  margin-left: 8px;
+  position: relative;
+  z-index: 7;
+}
+
+/* search bar */
+.header-left .search-bar {
+  width: 365px;
+  height: 32px;
+  max-width: 100%;
+  border-radius: 4px;
+  background-color: #f2f2f2;
+  padding: 1px 16px 1px 16px;
+}
+
+.search-bar .search-bar__icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+}
+
+.search-bar .search-bar__input {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #999;
+}
+
+.search-bar__input::placeholder {
+  color: #999;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.header .header-logo {
+  width: 32px;
+  height: 32px;
+}
+
+/* header right */
+.header .header-right {
+  max-width: 650px;
+  width: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  height: 100%;
+}
+
+.header-right__item {
+  flex-shrink: 0;
+}
+
+.global-field-container {
+  color: #1e2633;
+}
+
+.global-field-container:hover {
+  color: #2a7efc !important;
+}
+
+.global-field-container:hover .icon-global {
+  background-color: #2a7efc !important;
+}
+
+.header-right__text {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.header-right__item .icon {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+}
+
+.avatar-container {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}

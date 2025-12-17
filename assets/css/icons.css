@@ -1,0 +1,225 @@
+.icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-image: url("../icons/ICON.svg");
+  mask-repeat: no-repeat;
+  background-color: #c5ccdf;
+}
+
+/* header left */
+.icon-switch-app {
+  background: url("../icons/icon-swich-app-white.248ca01677e3e31a.svg")
+    no-repeat;
+  mask-image: none;
+  width: 24px;
+  height: 24px;
+}
+
+.icon-app-recruitment {
+  background: url("../icons/logo-recruitment-new.d56a0096f9a2229b.svg")
+    no-repeat;
+  background-size: contain;
+  mask-image: none;
+  width: 32px;
+  height: 32px;
+}
+
+.icon-search {
+  mask-position: -1px -658px;
+}
+
+/* header right */
+.icon-global {
+  mask-position: 0px -608px;
+  background-color: #7a8188;
+}
+
+.icon-notification-speaker {
+  background: url("../icons/icon-notification-version.d5e3dc604036ed5b.svg")
+    no-repeat;
+  mask-image: none;
+}
+
+.icon-store-blue {
+  background: url("../icons/cs-icon-store.svg") no-repeat;
+  mask-image: none;
+}
+
+.icon-user-plus {
+  background: url("../icons/icon-user-plus.svg") no-repeat;
+  mask-image: none;
+}
+
+.icon-message-blue {
+  background: url("../icons/icon-message-blue.svg") no-repeat;
+  mask-image: none;
+}
+
+.icon-notification-bell {
+  background: url("../icons/icon-notification.svg") no-repeat;
+  mask-image: none;
+}
+
+.icon-question-mark {
+  background: url("../icons/icon-question-mark.svg") no-repeat;
+  mask-image: none;
+}
+
+.icon-more-menu {
+  background: url("../icons/icon-more-menu.svg") no-repeat;
+  mask-image: none;
+}
+
+.icon-knowledge-yellow {
+  background: url("../icons/icon-knowledge-yellow.svg") no-repeat;
+  mask-image: none;
+  background-color: transparent !important;
+}
+
+.icon-avartar-user {
+  background: url("../images/image-user-avatar.png") no-repeat;
+  mask-image: none;
+}
+
+/* sidebar */
+.icon-sb-recruitment {
+  mask-position: -94px -113px;
+}
+
+.icon-sb-candidate-active {
+  mask-position: -24px -112px;
+}
+
+.icon-sb-calendar {
+  mask-position: -144px -113px;
+}
+
+.icon-sb-talent-pools {
+  mask-position: 0px -112px;
+}
+
+.icon-sb-recruitment-campaign-active {
+  mask-position: -73px -633px;
+}
+
+.icon-sb-task {
+  mask-position: -336px -113px;
+}
+
+.icon-email-ai-marketing {
+  mask-position: -160px -248px;
+}
+
+.icon-chat-box {
+  mask-position: -72px -845px;
+}
+
+.icon-sb-report {
+  mask-position: -72px -113px;
+}
+
+.icon-sb-setting {
+  mask-position: 0px -136px;
+}
+
+.icon-sb-other {
+  mask-position: -359px -614px;
+}
+
+.icon-sb-left-arrow {
+  mask-position: -60px -696px;
+  width: 20px !important;
+  height: 20px !important;
+}
+
+/* main content */
+.icon-add {
+  mask-position: -20px -656px;
+  width: 20px;
+  height: 20px;
+}
+
+.icon-arrow-down {
+  mask-position: -60px -696px;
+  width: 20px;
+  height: 20px;
+  rotate: 270deg;
+}
+
+.icon-AI-search {
+  background: url("../icons/ai-search-candidate.svg") no-repeat;
+  mask-image: none;
+}
+
+.icon-filter {
+  mask-position: -40px -656px;
+  width: 20px !important;
+  height: 20px !important;
+  background-color: #7a8188;
+}
+
+.icon-export {
+  mask-position: -60px -656px;
+  width: 20px !important;
+  height: 20px !important;
+  background-color: #7a8188;
+}
+
+.icon-interactive-history {
+  mask-position: 0 -844px;
+  width: 24px !important;
+  height: 24px !important;
+  background-color: #7a8188;
+}
+
+.icon-setting-column {
+  mask-position: -24px -608px;
+  width: 24px !important;
+  height: 24px !important;
+  background-color: #7a8188;
+}
+
+.icon-arrow-right {
+  mask-position: -40px -696px;
+  width: 20px !important;
+  height: 20px !important;
+}
+
+.icon-arrow-left {
+  mask-position: -60px -696px;
+  width: 20px !important;
+  height: 20px !important;
+}
+
+.icon-edit {
+  mask-position: -180px -656px;
+  width: 20px !important;
+  height: 20px !important;
+}
+
+/* popup */
+.icon-calendar {
+  mask-position: -146px -114px;
+  width: 20px;
+  height: 20px;
+  background-color: #666;
+}
+
+.icon-close {
+  mask-position: -73px -136px;
+}
+
+.icon-more-vertical {
+  mask-position: -362px -624px;
+  width: 16px;
+  height: 4px;
+  background-color: #666;
+}
+
+.icon-plus-blue {
+  mask-position: -369px -705px;
+  width: 14px;
+  height: 14px;
+  background-color: #2680eb;
+}

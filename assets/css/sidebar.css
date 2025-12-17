@@ -1,0 +1,140 @@
+/* side bar */
+.content .sidebar {
+  width: 233px;
+  min-width: 233px;
+  background-color: #051529;
+  padding: 0;
+  height: 100%;
+  position: relative;
+  transition: width 0.3s ease, min-width 0.3s ease;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+  min-width: 70px;
+}
+
+.sidebar .sidebar-list {
+  padding: 32px 16px 16px 16px;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: visible;
+}
+
+.sidebar.collapsed .sidebar-list {
+  padding: 32px 8px 16px 8px;
+}
+
+.sidebar .sidebar-item {
+  height: 40px;
+  padding: 0 8px;
+  margin-bottom: 4px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  overflow: visible;
+}
+
+.sidebar.collapsed .sidebar-item {
+  justify-content: center;
+  padding: 0;
+  gap: 0 !important;
+}
+
+.sidebar-item--active {
+  background-color: #2680eb;
+}
+
+.sidebar-content {
+  font-size: 14px;
+  font-weight: 500;
+  color: #c5ccdf;
+  transition: opacity 0.3s ease, width 0.3s ease;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.sidebar.collapsed .sidebar-content {
+  display: none;
+}
+
+.sidebar-item--active .sidebar-content {
+  color: white;
+}
+
+.sidebar .icon {
+  width: 24px;
+  height: 24px;
+  min-width: 24px; /* Đảm bảo icon không bị co lại */
+  background-color: #c5ccd5;
+  flex-shrink: 0; /* Không cho icon bị co lại */
+}
+
+.sidebar-item--active .sidebar-icon {
+  background-color: white;
+}
+
+.sidebar-footer {
+  position: relative;
+  min-height: 150px;
+  flex-shrink: 0;
+}
+
+.sidebar-collapse-area {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  height: 40px;
+  padding: 0 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid;
+  border-radius: 4px;
+  z-index: 5;
+  color: white;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sidebar.collapsed .sidebar-collapse-area {
+  left: 8px;
+  right: 8px;
+  padding: 0;
+  justify-content: center;
+}
+
+.sidebar-collapse-area .icon {
+  flex-shrink: 0;
+  min-width: 20px;
+}
+
+.icon-sb-other {
+  transform: rotate(90deg);
+}
+
+.sidebar-footer .sidebar-content {
+  color: white;
+}
+
+.content .sidebar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../images/event-sidebar.86fc6daf7938e471.svg");
+  opacity: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.sidebar .sidebar-list,
+.sidebar-footer {
+  position: relative;
+  z-index: 10;
+}

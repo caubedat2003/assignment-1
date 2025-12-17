@@ -1,0 +1,70 @@
+/* Định nghĩa kích thước các cột  */
+.col-checkbox {
+  width: 50px;
+}
+.col-phone {
+  width: 327px;
+}
+.col-source {
+  width: 150px;
+}
+.col-name {
+  width: 167px;
+}
+.col-email {
+  width: 217px;
+}
+.col-campaign {
+  width: 220px;
+}
+.col-position {
+  width: 200px;
+}
+.col-recruitment-news {
+  width: 150px;
+}
+.col-recruitment-round {
+  width: 180px;
+}
+.col-rating {
+  width: 120px;
+}
+.col-apply-date {
+  width: 150px;
+}
+.col-education-level {
+  width: 150px;
+}
+.col-training-place {
+  width: 150px;
+}
+.col-major {
+  width: 150px;
+}
+.col-last-workplace {
+  width: 150px;
+}
+.col-exploiter {
+  width: 150px;
+}
+.col-user-unit {
+  width: 150px;
+}
+.col-fit-profile {
+  width: 285px;
+}
+.col-area {
+  width: 200px;
+}
+.col-referrer {
+  width: 150px;
+}
+.col-receive-info {
+  width: 250px;
+}
+.col-talent-pool {
+  width: 268px;
+}
+.col-action {
+  width: 80px;
+}

@@ -1,0 +1,226 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+.modal-overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.modal-container {
+  width: 560px;
+  max-height: 90vh;
+  background-color: white;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* modal header */
+.modal-header {
+  padding: 16px 24px;
+  margin-top: 16px;
+}
+
+.modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  color: #1e2633;
+}
+
+.modal-header .icon-close {
+  font-size: 20px;
+  background-color: #666666;
+  font-weight: bold;
+}
+
+/* modal body */
+.modal-body {
+  padding: 24px;
+  flex: 1;
+  overflow-y: auto;
+  background-color: white;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  font-size: 13px;
+}
+
+.form-label.required::after {
+  content: " *";
+  color: red;
+}
+
+.form-input {
+  width: 100%;
+  height: 36px;
+  padding: 8px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.form-input-area {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.form-input:focus {
+  border-color: #007bff;
+}
+
+/* Custom Select & Icons */
+.input-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-with-icon.right {
+  position: relative;
+}
+
+.input-with-icon.right .form-input {
+  flex: 1;
+  padding-right: 32px;
+}
+
+.input-with-icon.right .icon-calendar-container,
+.input-with-icon.right .icon-plus-blue {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+}
+
+.btn-icon-only {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #e0e0e0;
+  background: #f5f5f5;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #666;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Section Styling */
+.form-section-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #333;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  font-size: 12px;
+}
+
+.action-link {
+  font-weight: 500;
+  font-size: 13px;
+  display: inline-block;
+}
+
+/* modal footer */
+.modal-footer {
+  padding: 16px 24px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #f5f7fa;
+  flex-shrink: 0;
+}
+
+.date-input {
+  position: relative;
+}
+
+/* Ẩn calendar icon mặc định của input date/month */
+.date-input::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+}
+
+/* Đảm bảo icon custom luôn hiển thị */
+.input-with-icon.right .icon-calendar-container {
+  position: absolute;
+  right: 10px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Style cho input date khi có giá trị */
+.date-input::-webkit-datetime-edit {
+  padding: 0;
+}
+
+.date-input::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+
+.date-input::-webkit-datetime-edit-text {
+  padding: 0 2px;
+}
+
+.date-input::-webkit-datetime-edit-month-field,
+.date-input::-webkit-datetime-edit-day-field,
+.date-input::-webkit-datetime-edit-year-field {
+  padding: 0;
+}
+
+/* Giữ màu text khi có giá trị */
+.date-input:valid {
+  color: #333;
+}
+
+/* Placeholder color cho date input rỗng */
+.date-input:invalid {
+  color: #999;
+}
+
+/* Scrollbar đẹp hơn cho modal */
+.modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+.modal-body::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
